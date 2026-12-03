@@ -51,4 +51,4 @@ Pictures
 
 ![Motion Blur](images/motionblur.jpg)
 
-* Scene containing bouncing spheres with a simulated motion blur effect.*
+*Texture mapped Scene containing bouncing spheres with a simulated motion blur effect.*
