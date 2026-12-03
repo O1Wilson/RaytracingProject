@@ -17,6 +17,7 @@ set ( SOURCE_RAY_TRACER
     source/material.h
     source/ray.h
     source/sphere.h
+    source/texture.h
     source/vec3.h
 )
 
