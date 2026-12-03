@@ -51,4 +51,8 @@ Pictures
 
 ![Motion Blur](images/motionblur.jpg)
 
-*Texture mapped Scene containing bouncing spheres with a simulated motion blur effect.*
+*Scene containing bouncing spheres with a simulated motion blur effect.*
+
+![Textured Sphere](images/TextureMappedSphere.jpg)
+
+*Sphere mapped with a planetary texture.*

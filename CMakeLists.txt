@@ -2,9 +2,9 @@
 
 project(RayTracer VERSION 1.0.0 LANGUAGES CXX)
 
-set ( CMAKE_CXX_STANDARD          11 )
+set ( CMAKE_CXX_STANDARD 11 )
 set ( CMAKE_CXX_STANDARD_REQUIRED ON )
-set ( CMAKE_CXX_EXTENSIONS        OFF )
+set ( CMAKE_CXX_EXTENSIONS OFF )
 
 set ( SOURCE_RAY_TRACER
     source/main.cpp
@@ -17,6 +17,7 @@ set ( SOURCE_RAY_TRACER
     source/material.h
     source/ray.h
     source/sphere.h
+    source/stb_image_helper.h
     source/texture.h
     source/vec3.h
 )
@@ -45,3 +46,11 @@ elseif (CMAKE_CXX_COMPILER_ID MATCHES "Clang")
 endif()
 
 add_executable(${PROJECT_NAME} ${SOURCE_RAY_TRACER})
+
+target_compile_definitions(${PROJECT_NAME} PRIVATE
+    TEXTURE_DIR="${CMAKE_SOURCE_DIR}/textures/"
+)
+
+target_include_directories(${PROJECT_NAME} PRIVATE
+    ${CMAKE_SOURCE_DIR}/external
+)
