@@ -56,3 +56,7 @@ Pictures
 ![Textured Sphere](images/TextureMappedSphere.jpg)
 
 *Sphere mapped with a planetary texture.*
+
+![Perlin Noise](images/PerlinNoise.jpg)
+
+*Perlin Noise mapped onto a sphere, simulating a marbled texture.*

@@ -15,6 +15,7 @@ set ( SOURCE_RAY_TRACER
     source/hittable_list.h
     source/interval.h
     source/material.h
+    source/perlin.h
     source/ray.h
     source/sphere.h
     source/stb_image_helper.h

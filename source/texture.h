@@ -1,6 +1,7 @@
 #ifndef TEXTURE_H
 #define TEXTURE_H
 
+#include "perlin.h"
 #include "stb_image_helper.h"
 
 class texture {
@@ -66,6 +67,19 @@ class image_texture : public texture {
 
     private:
         stb_image_helper image;
+};
+
+class noise_texture : public texture {
+    public:
+        noise_texture(double scale) : scale(scale) {}
+
+        color value(double u, double v, const point3& p) const override {
+            return color(.5, .5, .5) * (1 + std::sin(scale * p.z() + 10 * noise.turb(p, 7)));
+        }
+
+    private:
+        perlin noise;
+        double scale;
 };
 
 #endif
